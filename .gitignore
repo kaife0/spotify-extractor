@@ -1,0 +1,16 @@
+/node_modules
+/.env
+/dist
+.DS_Store
+/coverage
+npm-debug.log
+yarn-error.log
+.vscode
+.idea
+*.log
+*.tsbuildinfo
+/build
+/.next
+/out
+unclaimedmusicalworkrightshares.tsv
+

@@ -1,0 +1,26 @@
+{
+  "name": "spotify-extractor",
+  "version": "1.0.0",
+  "description": "Cross-reference Spotify artist catalogs with unclaimed musical work rights shares",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "weeknd": "node index.js \"The Weeknd\"",
+    "help": "node index.js --help"
+  },
+  "keywords": [
+    "spotify",
+    "music",
+    "isrc",
+    "rights",
+    "excel"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "node-fetch": "^2.7.0",
+    "exceljs": "^4.4.0"
+  }
+}
